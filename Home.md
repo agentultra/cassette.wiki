@@ -1,1 +1,1 @@
-Welcome to the ham-sandwich wiki!
+[[Motivation and Design]]
