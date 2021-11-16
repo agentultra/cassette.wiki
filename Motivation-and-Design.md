@@ -14,9 +14,9 @@ It should be easy to extend the framework to your particular use-case (ie: to fi
 
 It should be as simple to use as a cassette tape recorder:
 
-`[ ]`: Stop recording or playing
-`|>`: Play a cassette, pre-recorded `IO` responses to `IO` actions.
-`( )`: Record a cassette, record an `IO` session to disk
+- ⏹: Stop recording or playing
+- ▶️: Play a cassette, pre-recorded `IO` responses to `IO` actions.
+- ⏺: Record a cassette, record an `IO` session to disk
 
 ## Prior Art
 
